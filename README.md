@@ -16,9 +16,9 @@ This project uses [Vite](https://vite.dev/) for a fast development experience.
 
 - Node.js (16+) and npm
 
-### 1. Fork & Clone the repository
+### 1. Clone the repository
 
-Fork the repository on Github then clone the repo and navigate into the project folder:
+Clone the repo and navigate into the project folder:
 
 ```bash
 git clone [YOUR_REPOSITORY_URL]
